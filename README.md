@@ -11,7 +11,7 @@ Personal study notes, SUSTech coursework and solutions, supplementary exercises,
 
 Each edition has the same organization. Every document links to its corresponding document in the other language.
 
-两种语言的目录结构一致，每篇文档均可直接切换至另一语言对应页面。
+两种语言的目录结构一致，每篇文档均可直接切换至另一语言对应页面，可以使用md文档阅读器（如obsidian等）阅读。
 
 These are personal study materials, not official course materials or answer keys. Third-party source problems and referenced materials retain their respective rights.
 
