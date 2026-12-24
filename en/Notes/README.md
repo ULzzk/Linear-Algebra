@@ -8,6 +8,7 @@ The original notes section contains 32 pages, supplemented by four dated tutoria
 
 - [Important Remarks](Important-Remarks.md)
 - [Derived Results](Derived-Results.md)
+- [Derived Results (No Proofs)](Derived-Results-No-Proofs.md)
 - [Lectures](Lectures/README.md)
   - [2.26 · Complexity of Gaussian elimination](Lectures/2.26.md)
   - [3.5 · Matrix inverses and elementary matrices](Lectures/3.5.md)
