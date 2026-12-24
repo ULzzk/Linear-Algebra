@@ -1,18 +1,24 @@
-# 线性代数学习笔记与作业
+# Linear Algebra | 线性代数
 
-个人学习过程中整理的线性代数笔记、公式推导、例题及作业解题思路，均采用 Markdown 与 LaTeX 数学公式编写。
+Personal study notes, SUSTech coursework and solutions, supplementary exercises, and mathematical proofs, in Markdown and LaTeX.
 
-## 目录
+个人线性代数学习笔记、南方科技大学课程作业及解答、补充习题与证明，采用 Markdown 和 LaTeX 编写。
 
-- [笔记](笔记/目录.md)：课程笔记、二级结论、注意事项与专题补充；含原补充题中按日期记载的习题课笔记。
-- [作业](作业/目录.md)：HW1–HW14 全作业、独立补充题及难题。
+## Select a language | 选择语言
 
-## 阅读方法
+- [English](en/README.md)
+- [简体中文](zh/README.md)
 
-可在 GitHub 页面直接阅读，亦可将压缩包解压后作为 Obsidian 知识库打开；从各级目录进入所需内容。正文不依赖截图或扫描图。
+Each edition has the same organization. Every document links to its corresponding document in the other language.
 
-## 整理与使用说明
+两种语言的目录结构一致，每篇文档均可直接切换至另一语言对应页面。
 
-- 原笔记结构保留；题目用中文重新表述，数学条件、矩阵、推导及手写批注整理成可编辑形式。原稿中明显的数学笔误在相关位置修正或说明，部分未完整的证明附补充过程。
-- 个别题目原稿未包含所引用的全部数据（例如 HW8 第 3.3 节第 36 题），已在对应文档注明，没有补造数据。习题中相同的详解在全作业与独立补充题中均保留，便于按原结构阅读。
-- 本资料为个人学习记录，不是官方教材或标准答案，仍可能有疏漏。原课程题目、教材及引用材料的权利归各自权利人所有；公开发布前请确认相应引用或授权范围。
+These are personal study materials, not official course materials or answer keys. Third-party source problems and referenced materials retain their respective rights.
+
+本仓库为个人学习资料，并非官方教材或标准答案；第三方原题和引用资料的权利归各自权利人所有。
+
+## References and acknowledgements | 参考资料与特别感谢
+
+Special thanks to [線代啟示錄](https://ccjou.wordpress.com/) for its linear algebra articles and learning resources.
+
+特别感谢 [線代啟示錄](https://ccjou.wordpress.com/) 博客系列提供的线性代数学习参考。
